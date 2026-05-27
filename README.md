@@ -1,2 +1,23 @@
-# UART-LED-CONTROL
-Developed a UART-based LED control system using Arduino and Embedded C. The project enables LED ON/OFF operation through serial communication commands sent from a computer terminal or serial monitor.
+# UART LED Control
+
+Overview
+This project demonstrates LED control using UART communication.
+
+## Components Used
+- Arduino UNO
+- LED
+- Resistor
+- USB Cable
+
+## Features
+- Serial command-based LED control
+- UART communication
+- Real-time response
+
+## Technologies Used
+- Embedded C
+- Arduino IDE
+- UART Protocol
+
+## Output
+LED turns ON/OFF based on serial input commands.
